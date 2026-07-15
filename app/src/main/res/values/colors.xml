@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#0D2340</color>
+    <color name="primary_dark">#081729</color>
+    <color name="accent">#D32F2F</color>
+    <color name="accent_dark">#B71C1C</color>
+    <color name="background">#FFFFFFFF</color>
+    <color name="text_secondary">#8A000000</color>
+    <color name="card_background">#F0F2F5</color>
+    <color name="divider">#E0E3E8</color>
+
+    <color name="hazard_color_pothole">#FF9800</color>
+    <color name="hazard_color_flood">#2196F3</color>
+    <color name="hazard_color_accident">#F44336</color>
+    <color name="hazard_color_fallen_tree">#4CAF50</color>
+    <color name="hazard_color_traffic_light">#9C27B0</color>
+</resources>

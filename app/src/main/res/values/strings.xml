@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">SmartRoad</string>
+
+    <string name="app_title">SMARTROAD</string>
+    <string name="login_subtitle">Crowdsourced Road Hazard Reporting</string>
+    <string name="register_title">Create Account</string>
+
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+
+    <string name="action_login">Login</string>
+    <string name="action_register">Register</string>
+
+    <string name="register_prompt">Don\'t have an account? Register</string>
+    <string name="login_prompt">Already have an account? Login</string>
+
+    <string name="welcome_message">Welcome, %1$s</string>
+    <string name="lat_long_format">Lat: %1$.6f, Long: %2$.6f</string>
+    <string name="lat_long_placeholder">Lat: --, Long: --</string>
+    <string name="your_location">Your Location</string>
+
+    <string name="location_permission_rationale_title">Location Permission Needed</string>
+    <string name="location_permission_rationale_message">SmartRoad uses your location to center the map on where you are and show nearby road hazards. Please grant location access to continue.</string>
+    <string name="action_grant">Grant Permission</string>
+    <string name="action_not_now">Not Now</string>
+    <string name="location_permission_denied">Location permission denied. Showing a default location.</string>
+
+    <string name="nav_report">Report</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="report_hazard_title">Report Hazard</string>
+    <string name="label_hazard_type">Hazard Type</string>
+    <string name="hazard_pothole">Pothole</string>
+    <string name="hazard_flood">Flood</string>
+    <string name="hazard_accident">Accident</string>
+    <string name="hazard_fallen_tree">Fallen Tree</string>
+    <string name="hazard_traffic_light">Traffic Light</string>
+    <string name="hint_description">Description</string>
+    <string name="action_choose_image">Choose Image</string>
+    <string name="label_location_time">Location &amp; Time</string>
+    <string name="action_submit">Submit Report</string>
+
+    <string name="msg_uploading_photo">Uploading photo…</string>
+    <string name="msg_photo_uploaded">Photo uploaded</string>
+    <string name="msg_photo_upload_failed">Photo upload failed. Tap Choose Image to retry.</string>
+
+    <string name="error_select_hazard_type">Please select a hazard type</string>
+    <string name="error_description_required">Please enter a description</string>
+    <string name="error_photo_required">Please choose and upload a photo</string>
+    <string name="error_location_unavailable">Waiting for GPS location. Please try again in a moment.</string>
+    <string name="msg_report_submitted">Hazard report submitted successfully</string>
+    <string name="error_submit_failed">Failed to submit report: %1$s</string>
+
+    <string name="label_date">Date: %1$s</string>
+    <string name="label_time">Time: %1$s</string>
+
+    <string name="action_take_photo">Take Photo</string>
+    <string name="action_choose_gallery">Choose from Gallery</string>
+    <string name="error_camera_unavailable">No camera app available on this device</string>
+    <string name="msg_photo_capture_cancelled">Photo capture cancelled</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="label_total_reports_caption">Total Reports</string>
+    <string name="label_resolved_reports_caption">Reports Resolved</string>
+    <string name="action_logout">Logout</string>
+    <string name="action_edit_profile">Edit Profile</string>
+    <string name="action_save_changes">Save Changes</string>
+    <string name="label_change_password">Change Password</string>
+    <string name="hint_current_password">Current Password</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="hint_confirm_new_password">Confirm New Password</string>
+    <string name="action_update_password">Update Password</string>
+    <string name="msg_profile_updated">Profile updated</string>
+    <string name="msg_password_updated">Password updated successfully</string>
+
+    <string name="error_email_required">Email is required</string>
+    <string name="error_password_required">Password is required</string>
+
+    <string name="action_filter">Filter</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="label_status">Status</string>
+    <string name="status_new">New</string>
+    <string name="status_under_investigation">Under Investigation</string>
+    <string name="status_resolved">Resolved</string>
+
+    <string name="hazard_details_title">Hazard Details</string>
+    <string name="label_reporter">Reported by: %1$s</string>
+    <string name="label_status_value">Status: %1$s</string>
+    <string name="label_coordinates">Coordinates: %1$s</string>
+    <string name="msg_report_not_found">Report not found</string>
+    <string name="error_load_report_failed">Could not load report: %1$s</string>
+    <string name="action_back">Back</string>
+    <string name="action_hazard_map">Hazard Map</string>
+    <string name="marker_title_format">%1$s — Status: %2$s</string>
+
+    <string name="action_about">About</string>
+    <string name="about_app_description">SmartRoad — Crowdsourced Road Hazard Reporting and Monitoring System</string>
+    <string name="label_developed_by">Developed By</string>
+    <string name="team_members">Name 1\nName 2\nName 3\nName 4</string>
+    <string name="copyright_text">© 2026 SmartRoad Team. All rights reserved.</string>
+    <string name="github_repo_url">https://github.com/yourteam/smartroad</string>
+    <string name="action_more_options">More options</string>
+</resources>

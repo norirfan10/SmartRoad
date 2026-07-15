@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Warning triangle outline, safe-zone sized (66x66 within the 108x108 canvas); the navy
+         background shows through the unfilled interior. -->
+    <path
+        android:pathData="M54,25.5L87,82.5L21,82.5Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Exclamation bar -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M51,44h6v20h-6z" />
+    <!-- Exclamation dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M50,72a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z" />
+</vector>

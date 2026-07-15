@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_hazard_type"
+            android:textColor="@color/text_secondary"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/cbPothole"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableEnd="@drawable/swatch_pothole"
+            android:drawablePadding="8dp"
+            android:text="@string/hazard_pothole" />
+
+        <CheckBox
+            android:id="@+id/cbFlood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableEnd="@drawable/swatch_flood"
+            android:drawablePadding="8dp"
+            android:text="@string/hazard_flood" />
+
+        <CheckBox
+            android:id="@+id/cbAccident"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableEnd="@drawable/swatch_accident"
+            android:drawablePadding="8dp"
+            android:text="@string/hazard_accident" />
+
+        <CheckBox
+            android:id="@+id/cbFallenTree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableEnd="@drawable/swatch_fallen_tree"
+            android:drawablePadding="8dp"
+            android:text="@string/hazard_fallen_tree" />
+
+        <CheckBox
+            android:id="@+id/cbTrafficLight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableEnd="@drawable/swatch_traffic_light"
+            android:drawablePadding="8dp"
+            android:text="@string/hazard_traffic_light" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_status"
+            android:textColor="@color/text_secondary"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/cbStatusNew"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/status_new" />
+
+        <CheckBox
+            android:id="@+id/cbStatusInvestigation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/status_under_investigation" />
+
+        <CheckBox
+            android:id="@+id/cbStatusResolved"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/status_resolved" />
+
+    </LinearLayout>
+</ScrollView>
