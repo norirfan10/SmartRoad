@@ -13,6 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.bumptech.glide.Glide;
 import com.google.firebase.firestore.FirebaseFirestore;
 
+import java.text.SimpleDateFormat;
 import java.util.Locale;
 
 public class HazardDetailsActivity extends AppCompatActivity {
@@ -29,6 +30,8 @@ public class HazardDetailsActivity extends AppCompatActivity {
         TextView tvDescription = findViewById(R.id.tvDescription);
         TextView tvStatus = findViewById(R.id.tvStatus);
         TextView tvCoordinates = findViewById(R.id.tvCoordinates);
+        TextView tvReportDate = findViewById(R.id.tvReportDate);
+        TextView tvReportTime = findViewById(R.id.tvReportTime);
         ImageView ivPhoto = findViewById(R.id.ivPhoto);
         ImageButton btnBack = findViewById(R.id.btnBack);
 
@@ -56,6 +59,14 @@ public class HazardDetailsActivity extends AppCompatActivity {
                     tvStatus.setText(getString(R.string.label_status_value, report.status));
                     tvCoordinates.setText(getString(R.string.label_coordinates,
                             String.format(Locale.getDefault(), "%.6f, %.6f", report.latitude, report.longitude)));
+
+                    if (report.createdAt != null) {
+                        java.util.Date createdAt = report.createdAt.toDate();
+                        tvReportDate.setText(getString(R.string.label_date,
+                                new SimpleDateFormat("MMM dd, yyyy", Locale.getDefault()).format(createdAt)));
+                        tvReportTime.setText(getString(R.string.label_time,
+                                new SimpleDateFormat("hh:mm a", Locale.getDefault()).format(createdAt)));
+                    }
 
                     if (!TextUtils.isEmpty(report.photoUrl)) {
                         Glide.with(this).load(report.photoUrl).into(ivPhoto);

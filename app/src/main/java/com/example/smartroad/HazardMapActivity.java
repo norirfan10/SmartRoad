@@ -1,6 +1,7 @@
 package com.example.smartroad;
 
 import android.content.Intent;
+import android.location.Location;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -36,6 +37,7 @@ public class HazardMapActivity extends AppCompatActivity implements OnMapReadyCa
 
     private GoogleMap googleMap;
     private FirebaseFirestore firestore;
+    private LocationHelper locationHelper;
 
     private final List<HazardReport> allReports = new ArrayList<>();
     private final Map<Marker, HazardReport> markerReportMap = new HashMap<>();
@@ -49,6 +51,7 @@ public class HazardMapActivity extends AppCompatActivity implements OnMapReadyCa
         setContentView(R.layout.activity_hazard_map);
 
         firestore = FirebaseFirestore.getInstance();
+        locationHelper = new LocationHelper(this);
 
         selectedHazardTypes.addAll(Arrays.asList(
                 getString(R.string.hazard_pothole),
@@ -78,7 +81,31 @@ public class HazardMapActivity extends AppCompatActivity implements OnMapReadyCa
     public void onMapReady(GoogleMap map) {
         googleMap = map;
         googleMap.setOnInfoWindowClickListener(this);
+        centerOnCurrentLocation();
         loadHazardReports();
+    }
+
+    private void centerOnCurrentLocation() {
+        locationHelper.requestCurrentLocation(new LocationHelper.LocationCallback() {
+            @Override
+            public void onLocationResult(Location location) {
+                if (googleMap != null) {
+                    LatLng latLng = new LatLng(location.getLatitude(), location.getLongitude());
+                    googleMap.moveCamera(CameraUpdateFactory.newLatLngZoom(latLng, 15f));
+                }
+            }
+
+            @Override
+            public void onLocationDenied() {
+                Toast.makeText(HazardMapActivity.this, R.string.location_permission_denied, Toast.LENGTH_LONG).show();
+            }
+
+            @Override
+            public void onLocationFailed(Exception e) {
+                Toast.makeText(HazardMapActivity.this,
+                        "Could not get current location: " + e.getMessage(), Toast.LENGTH_LONG).show();
+            }
+        });
     }
 
     private void loadHazardReports() {
